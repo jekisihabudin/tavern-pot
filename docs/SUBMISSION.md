@@ -28,8 +28,8 @@ landed in the realm.
 
 - Realm (Onyx testnet): https://onyx.testnets.gno.land/r/g187u6fy4vw0tgfeg9a46rylqukh8f2py2pqmsck/tavernpot
 - Deploy tx: `EFA675E86C5E8B72076589DFAFEAFA9C8A78BC075C333001A38288B4A824D1D2`
-- Repo: https://github.com/jekisihabudin/tavern-pot *(isi setelah push)*
-- Demo video: *(YouTube, setelah Jeki upload)*
+- Repo: https://github.com/jekisihabudin/tavern-pot
+- Demo video: *(BLOCKER — YouTube link belum ada; isi setelah Jeki upload, jangan submit sebelum terisi/dihapus sadar)*
 
 **Honest status:** deployed to Onyx testnet on 12 Dec 2026 (tx above,
 success). Onyx packages start inert and become callable after a package
