@@ -1,0 +1,5 @@
+# secrets / local chain state — never commit
+.gnokey-password
+*.key
+tx.json
+*.err
