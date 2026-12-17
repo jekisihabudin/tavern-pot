@@ -15,11 +15,11 @@ separate frontend.
 - Deploy tx: `EFA675E86C5E8B72076589DFAFEAFA9C8A78BC075C333001A38288B4A824D1D2`
   (height 1802841, success)
 - Demo video: https://youtu.be/Ewsqh82auHw
-- DoraHacks build: https://dorahacks.io/build/54351
+- DoraHacks build: https://dorahacks.io/build/54351 (submitted, Under Review)
 
 > Status (verified 17 Dec 2026): the package was enabled by an approver and
 > the realm went live on Onyx on 14 Dec 2026. Pot #1 "Demo: Community Tavern
-> Fund" is seeded and renders on gnoweb as open, raised 0 / 1,000,000 ugnot.
+> Fund" is seeded and renders on gnoweb as open, raised 0 / 1,000,000 ugnot (1 GNOT goal).
 > The realm source in this repo is exactly what was deployed; the test file
 > additionally covers the contribute/claim and refund money paths (4/4 local
 > tests, below).
