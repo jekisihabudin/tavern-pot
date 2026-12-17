@@ -79,7 +79,7 @@ tavernpot/
   gnomod.toml          module path
 docs/
   VIDEO-SCRIPT.md      demo video script/storyboard
-  SUBMISSION.md        DoraHacks submission text (draft)
+  SUBMISSION.md        DoraHacks submission text (submitted, build 54351)
 ```
 
 ## License
